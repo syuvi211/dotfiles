@@ -1,0 +1,13 @@
+#
+# ~/.bashrc
+#
+
+# If not running interactively, don't do anything
+[[ $- != *i* ]] && return
+PS1='\[\e[1;38;2;180;220;235m\][\u@\h \w]\[\e[0m\]\$ '
+
+# alias ls='ls --color=auto'
+# alias grep='grep --color=auto'
+# PS1='[\u@\h \W]\$ '
+alias clean='pacman -Qdtq | sudo pacman -Rns -'
+neofetch --backend kitty --source ~/.config/neofetch/png/asya1.png
